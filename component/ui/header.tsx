@@ -1,11 +1,12 @@
 "use client";
 
+import React from "react";
 import Link from "next/link";
 import { useState } from "react";
 import { AudioWaveform, X, Menu, MessageCircle, Phone } from "lucide-react";
 import { ThemeToggle } from "./theme-toggle";
 import { SignInButton } from "../auth/sign-in-button";
-import { Button } from "@/component/ui/button";
+import { Button } from "./button";
 
 export function Header() {
   const navItems = [
